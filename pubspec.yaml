@@ -1,0 +1,58 @@
+name: immowin
+publish_to: 'none'
+description: "Immowin — apporteur d'affaires immobilier (MVP)"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  url_launcher: ^6.3.0
+  flutter_riverpod: ^2.5.1
+  go_router: ^14.1.4
+  dio: ^5.5.0+1
+  # IMPORTANT : aligne intl avec flutter_localizations
+  intl: ^0.20.2
+  uuid: ^4.4.2
+  shared_preferences: ^2.2.3
+  flutter_svg: ^2.0.10+1
+  share_plus: ^11.1.0
+  qr_flutter: ^4.1.0
+  # Active plus tard si besoin de carte + géoloc :
+  # google_maps_flutter: ^2.7.0
+  # geolocator: ^12.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  very_good_analysis: ^5.1.0
+
+  flutter_native_splash: ^2.4.1
+  flutter_launcher_icons: ^0.13.1
+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/monster/
+    - assets/branding/bridgr_logo.png
+    - assets/branding/bridgr_mark.png
+
+flutter_native_splash:
+ color: "#ffffff"
+ image: assets/branding/bridgr_logo.png
+ android_12:
+   color: "#ffffff"
+   image: assets/branding/bridgr_mark.png
+
+flutter_icons:
+ android: true
+ ios: true
+ image_path: assets/branding/bridgr_mark.png
+ adaptive_icon_background: "#ffffff"
+ adaptive_icon_foreground: assets/branding/bridgr_mark.png
